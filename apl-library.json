@@ -1,20 +1,20 @@
 {
-  "name": "python_markdown_math",
-  "package": "python-markdown-math",
-  "version": "1.0.0",
-  "title": "مكتبة python_markdown_math — مكتبة mdx_math للغة APL للغة APL",
-  "description": "مكتبة mdx_math للغة APL. كلمات عربية للغة APL تلف حزمة mdx_math.",
-  "entry": "python_markdown_math_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-markdown-math"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_markdown_math"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_markdown_math"
+ "name": "python_markdown_math",
+ "package": "python-markdown-math",
+ "version": "1.0.0",
+ "title": "مكتبة python_markdown_math للغة APL",
+ "description": "مكتبة mdx_math للغة APL. كلمات عربية للغة APL تلف حزمة mdx_math.",
+ "entry": "python_markdown_math_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-markdown-math"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_markdown_math"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_markdown_math"
 }
