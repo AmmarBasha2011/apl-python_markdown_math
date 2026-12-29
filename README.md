@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة python_markdown_math للغة APL
 
 مكتبة mdx_math للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mdx_math`.
